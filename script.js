@@ -22,7 +22,7 @@ const TEAM = [
 ];
 
 const PROJECTS = [
-  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Video", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", image: "", label: "NEW BEGINNINGS", featured: true },
+  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Video", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", video: "video1.mp4", label: "NEW BEGINNINGS", featured: true },
   { title: "Orientasi Pelajar Baharu 2026", category: "Video", year: "2026", description: "Sorotan aktiviti dan pengalaman minggu orientasi pelajar baharu.", image: "", label: "WELCOME TO KVSR" },
   { title: "KVSR Fun Run 2026", category: "Video", year: "2026", description: "Rakaman suasana, penyertaan dan detik menarik program larian.", image: "", label: "MOVE TOGETHER" },
   { title: "Majlis Khatam Al-Quran", category: "Video", year: "2026", description: "Liputan aktiviti penghayatan dan pengisian sepanjang Ramadan.", image: "", label: "RAMADAN MOMENTS" },
