@@ -9,16 +9,16 @@
    ========================================================== */
 
 const TEAM = [
-  { name: "PN NOOR EFNIE ADEELYANA BINTI AWALUDIN", role: "Penyelaras TVPSSMULTIMEDIAKVSR", roleEn: "TVPSSMULTIMEDIAKVSR Coordinator", image: "", initials: "NE" },
+  { name: "PN NOOR EFNIE ADEELYANA BINTI AWALUDIN", role: "Penyelaras TVPSSMULTIMEDIAKVSR", roleEn: "TVPSSMULTIMEDIAKVSR Coordinator", image: "image1.jpg", initials: "NE" },
   { name: "MUHAMMAD IRFAN DANIEL BIN MOHD ISA", role: "Ketua TVPSSMULTIMEDIA", roleEn: "Head of TVPSSMULTIMEDIA", image: "image2.jpg", initials: "MI" },
-  { name: "MUHAMMAD SUFYAN BIN MUHAMMAD SYAHRAN", role: "Penyunting Video", roleEn: "Video Editor", image: "", initials: "MS" },
-  { name: "NURQASEH BATRISYIA BINTI ARDHI", role: "Wartawan", roleEn: "Reporter", image: "", initials: "NB" },
-  { name: "NUR ARIANNA DANIA BINTI AHMAD KHAIRI", role: "Jurugambar", roleEn: "Photographer", image: "", initials: "NA" },
-  { name: "MUHAMMAD HAZIQ BIN MOHAMED NOR KHAIRI", role: "Jurugambar", roleEn: "Photographer", image: "", initials: "MH" },
-  { name: "AQIL FIQRI BIN FAIZAL", role: "Wartawan", roleEn: "Reporter", image: "", initials: "AF" },
-  { name: "BAKHTIAR HAKIMULLAH BIN BAKHTIAR SAMSUL KAMAL ARIFIN", role: "Wartawan", roleEn: "Reporter", image: "", initials: "BH" },
-  { name: "AIN’NURJASMIN BINTI MUHAMAD KHIR", role: "JuruVideo", roleEn: "Videographer", image: "", initials: "AJ" },
-  { name: "ABDUL AZIM SHAH BIN ABD AZIZ", role: "Jurugambar", roleEn: "Photographer", image: "", initials: "AA" }
+  { name: "MUHAMMAD SUFYAN BIN MUHAMMAD SYAHRAN", role: "Penyunting Video", roleEn: "Video Editor", image: "image3.jpg", initials: "MS" },
+  { name: "NURQASEH BATRISYIA BINTI ARDHI", role: "Wartawan", roleEn: "Reporter", image: "image4.jpg", initials: "NB" },
+  { name: "NUR ARIANNA DANIA BINTI AHMAD KHAIRI", role: "Jurugambar", roleEn: "Photographer", image: "image5.jpg", initials: "NA" },
+  { name: "MUHAMMAD HAZIQ BIN MOHAMED NOR KHAIRI", role: "Jurugambar", roleEn: "Photographer", image: "image6.jpg", initials: "MH" },
+  { name: "AQIL FIQRI BIN FAIZAL", role: "Wartawan", roleEn: "Reporter", image: "image7.jpg", initials: "AF" },
+  { name: "BAKHTIAR HAKIMULLAH BIN BAKHTIAR SAMSUL KAMAL ARIFIN", role: "Wartawan", roleEn: "Reporter", image: "image8.jpg", initials: "BH" },
+  { name: "AIN’NURJASMIN BINTI MUHAMAD KHIR", role: "JuruVideo", roleEn: "Videographer", image: "image9.jpg", initials: "AJ" },
+  { name: "ABDUL AZIM SHAH BIN ABD AZIZ", role: "Jurugambar", roleEn: "Photographer", image: "image10.jpg", initials: "AA" }
 ];
 
 const PROJECTS = [
