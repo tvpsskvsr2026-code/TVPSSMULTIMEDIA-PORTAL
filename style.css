@@ -36,3 +36,76 @@
         transition: none;
     }
 }
+
+
+/* VIDEO PROJECT BUTTONS */
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.project-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px 15px;
+  background: #12324a;
+  color: #8cddff;
+  border: 1px solid #286287;
+  font-size: 11px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: .3s;
+}
+
+.project-btn:hover {
+  background: #1b5275;
+  transform: translateY(-3px);
+}
+
+/* VIDEO MODAL */
+.video-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,.92);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.video-modal.hidden {
+  display: none;
+}
+
+.video-modal-content {
+  width: min(800px, 100%);
+  position: relative;
+  background: #0b1929;
+  padding: 25px;
+}
+
+.video-modal-content video {
+  width: 100%;
+  max-height: 70vh;
+  background: #000;
+}
+
+.video-close {
+  position: absolute;
+  top: 5px;
+  right: 12px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.video-modal-content h3 {
+  color: white;
+  margin: 0 35px 18px 0;
+}
