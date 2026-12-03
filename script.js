@@ -50,7 +50,12 @@ const ICONS = [
 
 // MEMORY ALBUM — imej disyorkan bersaiz 3240 × 1350 px (nisbah 12:5).
 const MEMORY_ALBUM = [
-  { title: "Hari Pendaftaran 2026", src: "memory-penanda aras.jpg" },
+  { title: "Lawatan Penanda Aras KV JUASSEH", src: "memory-penanda aras.jpg" },
+  { title: "Majlis Lambaian Kasih", src: "memory-majlislambaiankasih.jpg" },
+  { title: "Majlis Sanjungan Budi", src: "memory-majlissanjunganbudi.jpg" },
+  { title: "Scrabble Competition", src: "memory-scrabblecompetition.jpg" },
+  { title: "Latihan Kebakaran", src: "memory-latihankebakaran.jpg" },
+  { title: "Hari Sukan Negara", src: "memory-harisukannegara.jpg" },
 ];
 
 const NEWS = [
