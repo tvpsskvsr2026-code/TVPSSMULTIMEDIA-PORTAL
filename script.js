@@ -10,7 +10,7 @@
 
 const TEAM = [
   { name: "PN NOOR EFNIE ADEELYANA BINTI AWALUDIN", role: "Penyelaras TVPSSMULTIMEDIAKVSR", roleEn: "TVPSSMULTIMEDIAKVSR Coordinator", image: "", initials: "NE" },
-  { name: "MUHAMMAD IRFAN DANIEL BIN MOHD ISA", role: "Ketua TVPSSMULTIMEDIA", roleEn: "Head of TVPSSMULTIMEDIA", image: "", initials: "MI" },
+  { name: "MUHAMMAD IRFAN DANIEL BIN MOHD ISA", role: "Ketua TVPSSMULTIMEDIA", roleEn: "Head of TVPSSMULTIMEDIA", image: "gambar.jpg", initials: "MI" },
   { name: "MUHAMMAD SUFYAN BIN MUHAMMAD SYAHRAN", role: "Penyunting Video", roleEn: "Video Editor", image: "", initials: "MS" },
   { name: "NURQASEH BATRISYIA BINTI ARDHI", role: "Wartawan", roleEn: "Reporter", image: "", initials: "NB" },
   { name: "NUR ARIANNA DANIA BINTI AHMAD KHAIRI", role: "Jurugambar", roleEn: "Photographer", image: "", initials: "NA" },
