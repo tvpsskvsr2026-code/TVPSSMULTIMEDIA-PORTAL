@@ -43,14 +43,14 @@ const GALLERY = [
   // { title: "Sorotan Program", type: "video", src: "https://www.youtube.com/embed/VIDEO_ID" }
 ];
 
-// ICON TVPSSMULTIMEDIA — gambar dipaparkan dalam nisbah 3:4.
+// ICON TVPSSMULTIMEDIA - Karya Ahli TVPSSMULTIMEDIAKVSR
 const ICONS = [
   // { title: "Logo Rasmi", src: "assets/icon-logo.jpg", link: "https://..." },
 ];
 
 // MEMORY ALBUM — imej disyorkan bersaiz 3240 × 1350 px (nisbah 12:5).
 const MEMORY_ALBUM = [
-  // { title: "Hari Pendaftaran 2026", src: "assets/memory-pendaftaran.jpg" },
+  { title: "Hari Pendaftaran 2026", src: "memory-penanda aras.jpg" },
 ];
 
 const NEWS = [
