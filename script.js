@@ -47,6 +47,10 @@ const GALLERY = [
 const ICONS = [
  { title: "Digital Content Creator Competition", src: "icon1.jpg"},
  { title: "Inovation Rovation Competition", src: "icon2.jpg"},
+ { title: "Pertandingan Forum Remaja (Tempat ke - 5)", src: "icon3.jpg"},
+ { title: "Best Duo Technical", src: "icon4.jpg"},
+ { title: "The Icon Leader", src: "icon5.jpg"},
+ { title: "Duta Kecil TVET (Mantan TVPSSMULTIMEDIA 2025)", src: "icon6.jpg"},
 ];
 
 // MEMORY ALBUM — imej disyorkan bersaiz 3240 × 1350 px (nisbah 12:5).
