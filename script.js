@@ -94,3 +94,50 @@ $("toTop").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"
 $("year").textContent = new Date().getFullYear();
 
 renderTeam();renderProjects();renderGallery();renderNews();
+
+
+/* PARALLAX EFFECT */
+const heroArt = document.querySelector(".hero-art");
+const heroNoise = document.querySelector(".hero-noise");
+
+window.addEventListener("scroll", () => {
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const scrollPosition = window.scrollY;
+
+    if (heroArt && scrollPosition < 700) {
+        heroArt.style.transform =
+            `translateY(${scrollPosition * 0.25}px)`;
+    }
+
+    if (heroNoise && scrollPosition < 700) {
+        heroNoise.style.transform =
+            `translateY(${scrollPosition * 0.12}px)`;
+    }
+}, { passive: true });
+
+
+/* SCROLL REVEAL ANIMATION */
+const revealElements = document.querySelectorAll(
+    ".section, .team-card, .project-card, .gallery-item, .news-item"
+);
+
+revealElements.forEach(element => {
+    element.classList.add("scroll-reveal");
+});
+
+const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+            revealObserver.unobserve(entry.target);
+        }
+    });
+}, {
+    threshold: 0.12
+});
+
+revealElements.forEach(element => {
+    revealObserver.observe(element);
+});
+
