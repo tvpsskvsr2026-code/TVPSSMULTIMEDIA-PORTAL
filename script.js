@@ -22,14 +22,16 @@ const TEAM = [
 ];
 
 const PROJECTS = [
-  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Dokumentasi", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", image: "", label: "NEW BEGINNINGS", featured: true },
-  { title: "Orientasi Pelajar Baharu 2026", category: "Dokumentasi", year: "2026", description: "Sorotan aktiviti dan pengalaman minggu orientasi pelajar baharu.", image: "", label: "WELCOME TO KVSR" },
-  { title: "KVSR Fun Run 2026", category: "Fotografi", year: "2026", description: "Rakaman suasana, penyertaan dan detik menarik program larian.", image: "", label: "MOVE TOGETHER" },
-  { title: "Ihya Ramadan 1447H", category: "Dokumentasi", year: "2026", description: "Liputan aktiviti penghayatan dan pengisian sepanjang Ramadan.", image: "", label: "RAMADAN MOMENTS" },
+  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Video", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", image: "", label: "NEW BEGINNINGS", featured: true },
+  { title: "Orientasi Pelajar Baharu 2026", category: "Video", year: "2026", description: "Sorotan aktiviti dan pengalaman minggu orientasi pelajar baharu.", image: "", label: "WELCOME TO KVSR" },
+  { title: "KVSR Fun Run 2026", category: "Video", year: "2026", description: "Rakaman suasana, penyertaan dan detik menarik program larian.", image: "", label: "MOVE TOGETHER" },
+  { title: "Majlis Khatam Al-Quran", category: "Video", year: "2026", description: "Liputan aktiviti penghayatan dan pengisian sepanjang Ramadan.", image: "", label: "RAMADAN MOMENTS" },
   { title: "Terjah Ramadan", category: "Video", year: "2026", description: "Kandungan video khas sepanjang program Ramadan.", image: "", label: "SPECIAL COVERAGE" },
   { title: "Khatam Al-Quran 1447H", category: "Fotografi", year: "2026", description: "Dokumentasi majlis khatam Al-Quran.", image: "", label: "A MEANINGFUL DAY" },
-  { title: "KVSR Fun Run 2025", category: "Fotografi", year: "2025", description: "Sorotan program dan aktiviti warga kolej.", image: "", label: "COMMUNITY IN MOTION" },
-  { title: "Reka Bentuk & Poster Program", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
+  { title: "Majlis Sambutan Hari Raya Aidilfitri", category: "Fotografi", year: "2025", description: "Sorotan program dan aktiviti warga kolej.", image: "", label: "COMMUNITY IN MOTION" },
+  { title: "Majlis Sambutan Hari Guru", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
+  { title: "Majlis Sanjungan Budi Lambaian Kasih", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
+  { title: "Kursus Badan Kepimpinan", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
 ];
 
 const GALLERY = [
