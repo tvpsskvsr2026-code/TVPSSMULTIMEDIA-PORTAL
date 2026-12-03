@@ -52,7 +52,7 @@ const ICONS = [
 const MEMORY_ALBUM = [
   { title: "Lawatan Penanda Aras KV JUASSEH", src: "memory-penanda aras.jpg" },
   { title: "Majlis Lambaian Kasih", src: "memory-majlislambaiankasih.jpg" },
-  { title: "Majlis Sanjungan Budi", src: "memory-majlissanjunganbudi.jpg" },
+  { title: "Majlis Sanjungan Budi", src: "memory-majlisanjunganbudi.jpg" },
   { title: "Scrabble Competition", src: "memory-scrabblecompetition.jpg" },
   { title: "Latihan Kebakaran", src: "memory-latihankebakaran.jpg" },
   { title: "Hari Sukan Negara", src: "memory-harisukannegara.jpg" },
