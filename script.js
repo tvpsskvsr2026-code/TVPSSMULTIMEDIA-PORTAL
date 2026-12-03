@@ -22,7 +22,7 @@ const TEAM = [
 ];
 
 const PROJECTS = [
-  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Video", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", video: "video1.mp4", label: "NEW BEGINNINGS", featured: true },
+  { title: "Hari Pendaftaran Pelajar Baharu Kohort 2026", category: "Video", year: "2026", description: "Dokumentasi hari pendaftaran pelajar baharu Kolej Vokasional Slim River.", image: "", label: "NEW BEGINNINGS", video: "video1.mp4", featured: true },
   { title: "Orientasi Pelajar Baharu 2026", category: "Video", year: "2026", description: "Sorotan aktiviti dan pengalaman minggu orientasi pelajar baharu.", image: "", label: "WELCOME TO KVSR" },
   { title: "KVSR Fun Run 2026", category: "Video", year: "2026", description: "Rakaman suasana, penyertaan dan detik menarik program larian.", image: "", label: "MOVE TOGETHER" },
   { title: "Majlis Khatam Al-Quran", category: "Video", year: "2026", description: "Liputan aktiviti penghayatan dan pengisian sepanjang Ramadan.", image: "", label: "RAMADAN MOMENTS" },
@@ -54,11 +54,61 @@ let currentLanguage = "ms";
 function renderTeam(){
   $("teamGrid").innerHTML = TEAM.map(member => `<article class="team-card"><div class="team-photo">${member.image ? `<img src="${safe(member.image)}" alt="${safe(member.name)}" loading="lazy">` : safe(member.initials || member.name.slice(0,2))}</div><h3>${safe(member.name)}</h3><p>${safe(currentLanguage === "en" ? member.roleEn : member.role)}</p></article>`).join("");
 }
-function renderProjects(){
+
+function renderProjects() {
   const query = ($("siteSearch").value || "").toLowerCase().trim();
-  const list = PROJECTS.filter(p => (activeFilter === "all" || p.category === activeFilter) && `${p.title} ${p.description} ${p.category} ${p.year}`.toLowerCase().includes(query));
-  $("portfolioGrid").innerHTML = list.map((p,i) => `<article class="project-card"><div class="project-cover">${p.image ? `<img src="${safe(p.image)}" alt="${safe(p.title)}" loading="lazy">` : ""}<span class="cover-index">${String(i+1).padStart(2,"0")} / ${safe(p.category.toUpperCase())}</span><span class="cover-word">${safe(p.label || p.title)}</span></div><div class="project-info"><div class="project-meta"><span>${safe(p.category.toUpperCase())}</span><span>${safe(p.year)}</span></div><h3>${safe(p.title)}</h3><p>${safe(p.description)}</p></div></article>`).join("");
+
+  const list = PROJECTS.filter(p =>
+    (activeFilter === "all" || p.category === activeFilter) &&
+    `${p.title} ${p.description} ${p.category} ${p.year}`
+      .toLowerCase().includes(query)
+  );
+
+  $("portfolioGrid").innerHTML = list.map((p, i) => `
+    <article class="project-card">
+
+      <div class="project-cover">
+        ${p.image ? `<img src="${safe(p.image)}" alt="${safe(p.title)}" loading="lazy">` : ""}
+
+        <span class="cover-index">
+          ${String(i + 1).padStart(2, "0")} / ${safe(p.category.toUpperCase())}
+        </span>
+
+        <span class="cover-word">${safe(p.label || p.title)}</span>
+      </div>
+
+      <div class="project-info">
+        <div class="project-meta">
+          <span>${safe(p.category.toUpperCase())}</span>
+          <span>${safe(p.year)}</span>
+        </div>
+
+        <h3>${safe(p.title)}</h3>
+        <p>${safe(p.description)}</p>
+
+        <div class="project-actions">
+          ${p.video ? `
+            <button class="project-btn"
+              onclick="playProjectVideo('${safe(p.video)}', '${safe(p.title)}')">
+              ▶ Tonton Video
+            </button>` : ""}
+
+          ${p.tiktok ? `
+            <a class="project-btn"
+              href="${safe(p.tiktok)}"
+              target="_blank"
+              rel="noopener noreferrer">
+              ↗ TikTok
+            </a>` : ""}
+        </div>
+      </div>
+
+    </article>
+  `).join("");
+
   $("noProjects").classList.toggle("hidden", list.length > 0);
+}
+
 }
 function renderGallery(){
   if(!GALLERY.length){$("galleryGrid").innerHTML = `<div class="gallery-placeholder">Tambah foto atau video<br>di dalam senarai GALLERY pada script.js</div><div class="gallery-placeholder">MEDIA / PHOTO</div><div class="gallery-placeholder">MEDIA / VIDEO</div><div class="gallery-placeholder">KVSR MOMENTS</div>`;return;}
@@ -92,6 +142,27 @@ document.addEventListener("keydown",e=>{if(e.key === "Escape")closeLightbox();})
 window.addEventListener("scroll",()=>$("toTop").classList.toggle("show",window.scrollY>500));
 $("toTop").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
 $("year").textContent = new Date().getFullYear();
+
+
+function playProjectVideo(src, title) {
+  const modal = document.getElementById("projectVideoModal");
+  const player = document.getElementById("projectVideoPlayer");
+
+  document.getElementById("projectVideoTitle").textContent = title;
+  player.src = src;
+  modal.classList.remove("hidden");
+  player.play();
+}
+
+function closeProjectVideo() {
+  const player = document.getElementById("projectVideoPlayer");
+
+  player.pause();
+  player.removeAttribute("src");
+  player.load();
+
+  document.getElementById("projectVideoModal").classList.add("hidden");
+}
 
 renderTeam();renderProjects();renderGallery();renderNews();
 
