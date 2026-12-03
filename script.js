@@ -30,8 +30,6 @@ const PROJECTS = [
   { title: "Khatam Al-Quran 1447H", category: "Fotografi", year: "2026", description: "Dokumentasi majlis khatam Al-Quran.", image: "", label: "A MEANINGFUL DAY" },
   { title: "Majlis Sambutan Hari Raya Aidilfitri", category: "Fotografi", year: "2025", description: "Sorotan program dan aktiviti warga kolej.", image: "", label: "COMMUNITY IN MOTION" },
   { title: "Majlis Sambutan Hari Guru", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
-  { title: "Majlis Sanjungan Budi Lambaian Kasih", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
-  { title: "Kursus Badan Kepimpinan", category: "Reka Bentuk", year: "2026", description: "Koleksi bahan visual dan reka bentuk grafik TVPSS.", image: "", label: "DESIGN COLLECTION" }
 ];
 
 const GALLERY = [
