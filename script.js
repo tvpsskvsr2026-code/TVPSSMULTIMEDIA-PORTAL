@@ -45,7 +45,8 @@ const GALLERY = [
 
 // ICON TVPSSMULTIMEDIA - Karya Ahli TVPSSMULTIMEDIAKVSR
 const ICONS = [
-  // { title: "Logo Rasmi", src: "assets/icon-logo.jpg", link: "https://..." },
+ { title: "Digital Content Creator Competition", src: "icon1.jpg"},
+ { title: "Inovation Rovation Competition", src: "icon2.jpg"},
 ];
 
 // MEMORY ALBUM — imej disyorkan bersaiz 3240 × 1350 px (nisbah 12:5).
